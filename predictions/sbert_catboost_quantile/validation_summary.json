@@ -1,0 +1,23 @@
+{
+  "model": "quantile",
+  "transformation": "quantile",
+  "validation_metrics": {
+    "mae": 11.868710835103299,
+    "rmse": 28.057608236346326,
+    "smape": 51.817588302716665,
+    "r2": 0.2871568179524697
+  },
+  "error_stats": {
+    "mean_error": -6.0684978743850415,
+    "median_abs_error": 5.425918556837635,
+    "mean_pct_error": 71.32986506274581,
+    "predictions_within_10pct": 13.320000000000002,
+    "predictions_within_20pct": 26.11
+  },
+  "bias": {
+    "mean_actual": 23.744198000000004,
+    "mean_predicted": 17.67570012561496,
+    "bias_dollars": -6.068497874385045,
+    "bias_percent": -25.557813636767364
+  }
+}

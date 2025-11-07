@@ -1,0 +1,13 @@
+# Virtual Environment
+ml_venv/
+*.env
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store

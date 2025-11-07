@@ -1,0 +1,21 @@
+{
+  "validation_metrics": {
+    "mae": 10.289675606845622,
+    "rmse": 17.979080194151546,
+    "smape": 51.13709008958867,
+    "r2": 0.38345497266931394
+  },
+  "error_stats": {
+    "mean_error": -4.6340088021102455,
+    "median_abs_error": 5.353423147973643,
+    "mean_pct_error": 72.62773433852239,
+    "predictions_within_10pct": 13.783783783783784,
+    "predictions_within_20pct": 26.583783783783783
+  },
+  "bias": {
+    "mean_actual": 21.69486972972973,
+    "mean_predicted": 17.060860927619483,
+    "bias_dollars": -4.634008802110248,
+    "bias_percent": -21.359929143801214
+  }
+}

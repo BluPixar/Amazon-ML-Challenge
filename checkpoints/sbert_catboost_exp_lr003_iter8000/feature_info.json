@@ -1,0 +1,18 @@
+{
+  "structural_features": [
+    "Normalized_Value",
+    "Pack_Quantity_Log",
+    "Brand_BTE",
+    "Unit_count",
+    "Unit_ct",
+    "Unit_fl",
+    "Unit_fluid",
+    "Unit_gram",
+    "Unit_lb",
+    "Unit_none",
+    "Unit_other",
+    "Unit_ounce",
+    "Unit_oz",
+    "Unit_pound"
+  ]
+}

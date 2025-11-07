@@ -1,0 +1,25 @@
+{
+  "model": "lr003_iter8000",
+  "model_checkpoint": "checkpoints/sbert_catboost_exp_lr003_iter8000",
+  "validation_smape": "50.56-50.65%",
+  "holdout_size": 10000,
+  "metrics": {
+    "mae": 9.745788030259149,
+    "rmse": 17.280156203035588,
+    "smape": 48.56953664766512,
+    "r2": 0.4269642475142057
+  },
+  "error_stats": {
+    "mean_error": -4.384466421952148,
+    "median_abs_error": 5.003048925863903,
+    "mean_pct_error": 67.73913976976473,
+    "predictions_within_10pct": 15.39,
+    "predictions_within_20pct": 28.9
+  },
+  "bias": {
+    "mean_actual": 21.666632,
+    "mean_predicted": 17.282165578047852,
+    "bias_dollars": -4.384466421952148,
+    "bias_percent": -20.236031248198373
+  }
+}

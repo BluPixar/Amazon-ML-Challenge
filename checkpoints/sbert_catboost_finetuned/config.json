@@ -1,0 +1,21 @@
+{
+  "dataset_folder": "dataset",
+  "checkpoint_folder": "checkpoints/sbert_catboost_finetuned",
+  "prediction_folder": "predictions/sbert_catboost_finetuned",
+  "train_size": 65000,
+  "val_size": 10000,
+  "sbert_model": "all-MiniLM-L6-v2",
+  "catboost_params": {
+    "iterations": 5000,
+    "learning_rate": 0.05,
+    "depth": 8,
+    "l2_leaf_reg": 9,
+    "random_seed": 42,
+    "verbose": 100,
+    "task_type": "CPU",
+    "loss_function": "RMSE",
+    "eval_metric": "RMSE",
+    "early_stopping_rounds": 200,
+    "use_best_model": true
+  }
+}
